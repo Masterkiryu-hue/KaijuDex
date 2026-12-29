@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "KaijuDex — Archivo MONARCH",
+  "short_name": "KaijuDex",
+  "description": "Enciclopedia personal y archivo cinematográfico de kaijus. Autor: Masterkiryu2k.",
+  "author": "Masterkiryu2k",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07101a",
+  "theme_color": "#08111b",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
+
+
+
+

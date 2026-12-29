@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08111b">
+  <meta name="description" content="KaijuDex, enciclopedia personal y archivo cinematográfico de kaijus.">
+  <meta name="author" content="Masterkiryu2k">
+  <title>KaijuDex — Archivo MONARCH</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="#catalog" aria-label="KaijuDex por Masterkiryu2k, inicio"><img class="brand-logo" src="assets/images/brand/kaijudex-logo.jpeg" alt="Logotipo KaijuDex de Masterkiryu2k"><span><strong>KAIJUDEX</strong><small>MONSTER ARCHIVE · SISTEMA DE REGISTRO</small></span></a><span class="connection" id="connection">ARCHIVO LOCAL</span></header>
+  <main>
+    <section class="catalog" id="catalog">
+      <img class="cover-image" src="assets/images/cover/kaijudex-portada.jpeg" alt="Portada KaijuDex con Mothra, Godzilla, King Ghidorah y Mechagodzilla" width="1280" height="853" fetchpriority="high">
+      <div class="hero"><div><div class="eyebrow">ARCHIVO CENTRAL / GENERACIÓN 001</div><h1>Catálogo Kaiju</h1><p>Una enciclopedia personal de monstruos gigantes. Consulta sus historias, características, habilidades y distintas encarnaciones.</p></div><div class="stats"><div class="stat"><b>004</b>Registros activos</div><div class="stat"><b>01</b>Generación</div></div></div>
+      <div class="toolbar" role="search"><label class="sr-only" for="search">Buscar en los expedientes</label><input id="search" type="search" placeholder="Buscar por nombre, categoría, era o habilidad…" autocomplete="off"><label class="sr-only" for="category-filter">Filtrar por categoría</label><select id="category-filter"><option value="">Todas las categorías</option><option>Kaiju</option><option>Guardián</option><option>Kaiju volador</option></select><label class="sr-only" for="era-filter">Filtrar por era</label><select id="era-filter"><option value="">Todas las eras</option><option>Showa</option><option>Heisei</option><option>Millennium</option><option>Reiwa</option><option>Monsterverse</option><option>Tristar</option></select></div>
+      <p class="result-count" id="result-count" aria-live="polite"></p><div class="layout" id="cards"></div>
+      <section class="gallery-block" aria-labelledby="gallery-title"><div class="eyebrow">MATERIAL VISUAL · ARCHIVO</div><h2 id="gallery-title">Galería de archivo</h2><p>Galería local organizada por kaiju y categoría. Solo se mostrarán imágenes con procedencia y permiso de uso documentados.</p><div class="gallery-archive" id="gallery"></div></section>
+    </section>
+    <section class="detail" id="detail" aria-live="polite"><button class="back" id="back-button" type="button">← Volver al catálogo</button><div id="profile"></div></section>
+  </main>
+  <dialog class="gallery-lightbox" id="gallery-lightbox" aria-labelledby="lightbox-title"><div class="lightbox-panel"><button class="lightbox-close" id="lightbox-close" type="button" aria-label="Cerrar imagen ampliada">Cerrar</button><h2 id="lightbox-title" class="sr-only">Imagen ampliada</h2><figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption"></figcaption></figure><p class="lightbox-credit" id="lightbox-credit"></p><a id="lightbox-source" class="gallery-source" target="_blank" rel="noopener noreferrer">Abrir página de origen</a></div></dialog>
+  <footer>KAIJUDEX · ARCHIVO PERSONAL · VERSIÓN 3.5 · AUTOR: Masterkiryu2k · MODELOS 3D: FASE FUTURA</footer>
+  <script src="assets/data.js"></script><script src="assets/gallery-data.js"></script><script src="assets/app.js"></script>
+  <script>if ('serviceWorker' in navigator && location.protocol !== 'file:') { window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(error => console.error('No se pudo registrar el service worker:', error))); }</script>
+</body>
+</html>
+
+
+
+
